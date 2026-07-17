@@ -21,7 +21,7 @@ class hello
           }
           else if(operator==2)
           {
-            System.out.println("The Subractor number is "+(num1-num2)~);
+            System.out.println("The Subractor number is "+(num1-num2));
           }
           else if(operator==3)
           {
